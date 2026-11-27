@@ -1,0 +1,8 @@
+python-chess
+pyarrow
+pandas
+numpy
+matplotlib
+tqdm
+jupyter
+# + torch
